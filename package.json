@@ -1,0 +1,16 @@
+{
+  "name": "awqaat-card",
+  "version": "1.0.0",
+  "description": "Awqaat prayer times Lovelace card for Home Assistant",
+  "main": "dist/awqaat-card.js",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c --watch"
+  },
+  "devDependencies": {
+    "rollup": "^3.29.4",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup-plugin-copy": "^3.5.0"
+  }
+}
